@@ -83,13 +83,22 @@ After you have launched a Spot Instance, if capacity is no longer available or d
 * Data Center is where the real physical equipment (compute machines, networking) housed
 
 
-
-
 ## Selecting a Region: 
 * Compliance with data governance and legal requirements
 * Proximity to your customers
 * Available services within a Region
 * Pricing
+
+
+## Edge location:
+
+Edge location is a site that Amazon CloudFront uses to store cached copies of your content closer to your customers for faster delivery.
+Suppose that your company’s data is stored in Brazil, and you have customers who live in China. To provide content to these customers, you don’t need to move all the content to one of the Chinese Regions. Instead of requiring your customers to get their data from Brazil, you can cache a copy locally at an edge location that is close to your customers in China. When a customer in China requests one of your files, Amazon CloudFront retrieves the file from the cache in the edge location and delivers the file to the customer. The file is delivered to the customer faster because it came from the edge location near China instead of the original source in Brazil.
+
+
+
+
+
 
 
 # **Module 3**
