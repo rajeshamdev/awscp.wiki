@@ -111,6 +111,29 @@ With AWS CloudFormation, you can treat your infrastructure as code. This means t
 CloudFormaton is IaCS, Infrastructure as Code Service.
 
 
+# Networking
+
+## Amazon Virtual Private Cloud (Amazon VPC)
+
+A networking service that can establish boundaries around your AWS resources is 
+[Amazon Virtual Private Cloud (Amazon VPC)](https://aws.amazon.com/vpc/).
+
+Amazon VPC enables you to provision an isolated section of the AWS Cloud. In this isolated section, resources can be launched in a virtual network that you define. Within a virtual private cloud (VPC), you can organize your resources into subnets. A subnet is a section of a VPC that can contain resources such as Amazon EC2 instances.
+
+
+## Internet gateway
+
+Attaching Internet gateway to VPC allows public traffic from the internet to VPC. An internet gateway is a connection between a VPC and the internet. You can think of an internet gateway as being similar to a doorway that customers use to enter the coffee shop. Without an internet gateway, no one can access the resources within your VPC.
+
+
+## Virtual private gateway
+
+The virtual private gateway is the component that allows protected internet traffic to enter into the VPC. A virtual private gateway enables you to establish a virtual private network (VPN) connection between your VPC and a private network, such as an on-premises data center or internal corporate network. A virtual private gateway allows traffic into the VPC only if it is coming from an approved network.
+
+## [AWS Direct Connect](https://aws.amazon.com/directconnect/)
+is a service that enables you to establish a dedicated private connection between your data center and a VPC.  
+
+The private connection that AWS Direct Connect provides helps you to reduce network costs and increase the amount of bandwidth that can travel through your network.
 
 
 # **Module 3**
