@@ -77,6 +77,12 @@ After you have launched a Spot Instance, if capacity is no longer available or d
 
 # **Module 2**
 
+## Selecting a Region: 
+* Compliance with data governance and legal requirements
+* Proximity to your customers
+* Available services within a Region
+* Pricing
+
 
 # **Module 3**
 
