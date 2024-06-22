@@ -77,6 +77,14 @@ After you have launched a Spot Instance, if capacity is no longer available or d
 
 # **Module 2**
 
+## Regions, Availability Zones and Data Centers:
+* AWS Regions are separate geographic areas. AWS Regions consist of multiple, physically separated and isolated Availability Zones that are connected with low latency, high throughput, highly redundant networking. 
+* Availability Zones consist of one or more discrete data centers, each with redundant power, networking, and connectivity, and housed in separate facilities.
+* Data Center is where the real physical equipment (compute machines, networking) housed
+
+
+
+
 ## Selecting a Region: 
 * Compliance with data governance and legal requirements
 * Proximity to your customers
