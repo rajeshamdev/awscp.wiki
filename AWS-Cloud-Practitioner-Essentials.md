@@ -218,6 +218,19 @@ Amazon Route 53 uses DNS resolution to identify AnyCompany.com’s corresponding
 
 The customer’s request is sent to the nearest edge location through Amazon CloudFront. Amazon CloudFront connects to the Application Load Balancer, which sends the incoming packet to an Amazon EC2 instance.
 
+
+To learn more about the concepts that were explored in Module 4, review these resources.
+
+[Networking and Content Delivery on AWS](https://aws.amazon.com/products/networking)
+
+[AWS Networking & Content Delivery Blog](https://aws.amazon.com/blogs/networking-and-content-delivery/)
+
+[Amazon Virtual Private Cloud](https://aws.amazon.com/vpc)
+
+[What is Amazon VPC?](https://docs.aws.amazon.com/vpc/latest/userguide/what-is-amazon-vpc.html)
+
+[How Amazon VPC works](https://docs.aws.amazon.com/vpc/latest/userguide/how-it-works.html)
+
 # **Module 3**
 
 
